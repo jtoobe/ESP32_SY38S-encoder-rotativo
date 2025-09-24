@@ -1,7 +1,8 @@
 // Pines del encoder
 const int pinA = 33;   // Señal A (verde)
 const int pinB = 32;   // Señal B (blanco)
-const int pinZ = 35;   // Señal Z (amarillo) -> elegir un pin libre en el ESP32
+const int pinZ = 35;   // Señal Z (amarillo) -> elegir un pin libre en el ESP32, este pin se activa al completar una vuelta
+                       // en otros encoddders rotativos similares puede no estar este cable
 
 volatile long contador = 0;
 volatile bool zDetectado = false;
